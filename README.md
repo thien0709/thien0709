@@ -85,7 +85,7 @@ Full-Stack Developer • Linux Enthusiast • Custom Keyboard Builder
 ### 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=thien0709&show_icons=true&hide_border=true&bg_color=282828&title_color=fb4934&text_color=ebdbb2&icon_color=fe8019" />
+  <img src="https://github-readme-stats.vercel.app/api?username=thien0709&show_icons=true&hide_border=true&bg_color=282828&title_color=fb4934&text_color=ebdbb2&icon_color=fe8019" />
 </p>
 
 ---
@@ -93,7 +93,7 @@ Full-Stack Developer • Linux Enthusiast • Custom Keyboard Builder
 ### 🧠 Top Languages
 
 <p align="center">
-  <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=thien0709&layout=compact&hide_border=true&bg_color=282828&title_color=fabd2f&text_color=ebdbb2&icon_color=fe8019" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thien0709&layout=compact&hide_border=true&bg_color=282828&title_color=fabd2f&text_color=ebdbb2&icon_color=fe8019" />
 </p>
 
 ---
@@ -101,7 +101,7 @@ Full-Stack Developer • Linux Enthusiast • Custom Keyboard Builder
 ### ⏱️ WakaTime Stats
 
 <p align="center">
-  <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/wakatime?username=thien0709&layout=compact&hide_border=true&bg_color=282828&title_color=83a598&text_color=ebdbb2&icon_color=fe8019" />
+  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=thien0709&layout=compact&hide_border=true&bg_color=282828&title_color=83a598&text_color=ebdbb2&icon_color=fe8019" />
 </p>
 
 ---
