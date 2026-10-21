@@ -31,7 +31,7 @@ Full-Stack Developer • Linux Enthusiast • Custom Keyboard Builder
 
 ---
 
-### &ensp;Tech Stack
+###  &ensp;Tech Stack
 
 <div align="center">
 
