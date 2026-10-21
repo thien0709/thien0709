@@ -21,17 +21,17 @@ Full-Stack Developer • Linux Enthusiast • Custom Keyboard Builder
 
 <img align="right" src="https://github-readme-stats-one-bice.vercel.app/api?username=thien0709&count_private=true&show_icons=true&icon_color=CE1D2D&text_color=718096&bg_color=00000000&hide_title=true&hide_border=true&include_all_commits=true" />
 
-### 👋 About Me
+### 󰅈&ensp;About Me
 
-- 🖥️ Systems & backend
-- ⌨️ Keyboard tinkerer
-- 🐧 Linux customizer
+- &ensp;Systems & backend
+-  &ensp;Keyboard tinkerer
+- &ensp;Linux customizer
 
 <br clear="right"/>
 
 ---
 
-### ⚡ Tech Stack
+### &ensp;Tech Stack
 
 <div align="center">
 
@@ -82,15 +82,7 @@ Full-Stack Developer • Linux Enthusiast • Custom Keyboard Builder
 
 ---
 
-### 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=thien0709&show_icons=true&hide_border=true&bg_color=282828&title_color=fb4934&text_color=ebdbb2&icon_color=fe8019" />
-</p>
-
----
-
-### 🧠 Top Languages
+### &ensp;Top Languages
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thien0709&layout=compact&hide_border=true&bg_color=282828&title_color=fabd2f&text_color=ebdbb2&icon_color=fe8019" />
@@ -98,7 +90,7 @@ Full-Stack Developer • Linux Enthusiast • Custom Keyboard Builder
 
 ---
 
-### ⏱️ WakaTime Stats
+### 󰔟&ensp;WakaTime Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/wakatime?username=thien0709&layout=compact&hide_border=true&bg_color=282828&title_color=83a598&text_color=ebdbb2&icon_color=fe8019" />
