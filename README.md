@@ -21,7 +21,7 @@ Full-Stack Developer • Linux Enthusiast • Custom Keyboard Builder
 
 <img align="right" src="https://github-readme-stats-one-bice.vercel.app/api?username=thien0709&count_private=true&show_icons=true&icon_color=CE1D2D&text_color=718096&bg_color=00000000&hide_title=true&hide_border=true&include_all_commits=true" />
 
-### 󰅈&ensp;About Me
+### &ensp;About Me
 
 - &ensp;Systems & backend
 -  &ensp;Keyboard tinkerer
@@ -31,7 +31,7 @@ Full-Stack Developer • Linux Enthusiast • Custom Keyboard Builder
 
 ---
 
-###  &ensp;Tech Stack
+### &ensp;Tech Stack
 
 <div align="center">
 
