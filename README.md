@@ -18,28 +18,18 @@ Full-Stack Developer • Linux Enthusiast • Custom Keyboard Builder
 
 ---
 
-<div align="center">
+<img align="right" src="https://github-readme-stats-one-bice.vercel.app/api?username=thien0709&count_private=true&show_icons=true&icon_color=CE1D2D&text_color=718096&bg_color=00000000&hide_title=true&hide_border=true&include_all_commits=true" />
 
-<table>
-  <tr>
-    <td align="left" valign="middle">
-      <h3>&ensp;About Me</h3>
-      <ul>
-        <li>&ensp;Systems &amp; backend</li>
-        <li> &ensp;Keyboard tinkerer</li>
-        <li>&ensp;Linux customizer</li>
-      </ul>
-    </td>
-    <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
-    <td align="center" valign="middle">
-      <img width="420" src="https://github-readme-stats-one-bice.vercel.app/api?username=thien0709&count_private=true&show_icons=true&icon_color=CE1D2D&text_color=718096&bg_color=00000000&hide_title=true&hide_border=true&include_all_commits=true" />
-    </td>
-  </tr>
-</table>
+### 󰅈&ensp;About Me
 
-</div>
+- &ensp;Systems & backend
+-  &ensp;Keyboard tinkerer
+- &ensp;Linux customizer
+
+<br clear="right"/>
 
 ---
+
 
 ### &ensp;Tech Stack
 
